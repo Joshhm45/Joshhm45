@@ -23,6 +23,6 @@ Python · pandas · NumPy · scikit-learn · fastText · Hugging Face Transforme
 
 ## Contact
 
-[Portfolio](https://joshuahim.vercel.app) · [LinkedIn](https://www.linkedin.com/in/joshua-vanbawihumhim-142750443/)
+[Portfolio](https://joshuahim.vercel.app) · [LinkedIn](https://www.linkedin.com/in/joshua-vanbawihumhim/)
 
 Languages: Chin, Burmese (native) · English (B2) · German (A1)
